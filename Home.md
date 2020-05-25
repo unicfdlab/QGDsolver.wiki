@@ -1,1 +1,1 @@
-# QGDsolver - an OpenFOAM+ framework to solve fluid problems using regularized equations
+# QGDsolver - an OpenFOAM+ framework to solve fluid flow problems using regularized equations
